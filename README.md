@@ -1,4 +1,4 @@
-# Hi, I'm Nahuel
+# Hi, I'm Nahuel Taibo
 
 Engineer by trade, maker by habit. Staff developer in Toronto. I build AI tools, apps, and robots.
 
