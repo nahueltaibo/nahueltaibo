@@ -2,7 +2,7 @@
 
 Engineer by trade, maker by habit. Staff developer in Toronto. I build AI tools, apps, and robots.
 
-Each public project I work on gets its own page on [taibo.ca](https://taibo.ca), with a log of updates.
+Each public project I work on gets its own page on [taibo.ca](https://taibo.ca).
 
 ## What I'm working on
 
